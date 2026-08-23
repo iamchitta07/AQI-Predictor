@@ -10,6 +10,8 @@ from sklearn.ensemble import RandomForestRegressor
 from xgboost import XGBRegressor
 from sklearn.metrics import mean_squared_error, r2_score, accuracy_score
 from sklearn.preprocessing import StandardScaler
+import os
+from dotenv import load_dotenv
 
 # Intel extension for scikit-learn
 from sklearnex import patch_sklearn
@@ -18,7 +20,9 @@ from sklearnex import patch_sklearn
 patch_sklearn()
 
 # Load your dataset
-data = pd.read_csv('C:\\Users\\HP\\Desktop\\dataset\\city_day.csv.csv')
+load_dotenv()
+csv_path = os.getenv("CSV_PATH")
+data = pd.read_csv(csv_path)
 
 # Display the first few rows of the dataset
 print(data.head())
