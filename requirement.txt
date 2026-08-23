@@ -1,0 +1,9 @@
+dotenv
+numpy 
+pandas
+scikit-learn
+xgboost
+joblib
+scikit-learn-intelex
+matplotlib
+ipykernel

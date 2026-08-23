@@ -1,0 +1,25 @@
+[project]
+name = "aqi-predictor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "daal>=2026.1.0",
+    "dotenv>=0.9.9",
+    "ipykernel>=7.3.0",
+    "joblib>=1.5.3",
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.2",
+    "pandas>=3.0.5",
+    "scikit-learn>=1.9.0",
+    "scikit-learn-intelex>=2026.1.0",
+    "xgboost>=3.4.1",
+]
+
+[project.scripts]
+aqi-predictor = "aqi_predictor:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
